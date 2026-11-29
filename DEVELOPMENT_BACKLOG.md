@@ -78,3 +78,13 @@ Predeclared permutation controls. Three fixed independent index-permutation seed
 
 1. Review these conditional diagnostics before expanding experiments; keep descriptive scenarios separate from statistical uncertainty.
 2. Review exact public release/terms/checksums and participant mapping before real-data integration.
+
+
+## Completed — 2026-11-29
+
+Permutation correctness pairing. Expose four joint correctness cells by generator class for each predeclared permutation. Discordances recover the paired balanced-accuracy delta; no extra bootstrap/population claim.
+
+## Next ordered work
+
+1. Review conditional strata and failure patterns before changing methods; avoid selecting favorable scenarios.
+2. Review exact public-data release/terms/checksums/participant mapping before integration.

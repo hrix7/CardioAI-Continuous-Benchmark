@@ -87,3 +87,10 @@ Pre-publication: 37 full-suite tests passed, regeneration and independent --veri
 Three fixed independent index-permutation seeds (91001–91003), order hashes and paired balanced-accuracy differences, separately per holdout cohort. Same RR marginals/labels and fixed training model; no favorable permutation selection or additional independent cohort. Added independent boundary/oracle tests. Full-suite and regenerated artifact checks are required before publication; actual counts and hosted checks are reported in the portfolio development log.
 
 Pre-push evidence: 39 full-suite tests passed; pipeline generation and independent --verify passed; git diff --check passed. Generated primary data bytes remain unchanged. No clinical or population validation.
+
+
+## 2026-11-29 — Permutation correctness pairing
+
+Expose four joint correctness cells by generator class for each predeclared permutation. Discordances recover the paired balanced-accuracy delta; no extra bootstrap/population claim. Independent boundary/oracle tests added. Actual full-suite/artifact validation recorded below before publication.
+
+Pre-push evidence: 41 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated data bytes unchanged; platform floating-point differences in diagnostics remain distinct from source changes.

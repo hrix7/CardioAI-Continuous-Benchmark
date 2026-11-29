@@ -187,6 +187,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "in_distribution": {
           "cases": [
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "d9c031a47351a157ba9db5176fff56a8e0508b14f7e51ed79c92e85297c81fee",
               "metrics": {
                 "accuracy": 1.0,
@@ -208,6 +226,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91001
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "fde60b782ccb95943a1e74b47f264839db4795f9c8acc4727b465e8a4bd6447c",
               "metrics": {
                 "accuracy": 1.0,
@@ -229,6 +265,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91002
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "baffd46fe4e6ec7db05d7a473092df8c7889e9d24d91548180c766ed28752541",
               "metrics": {
                 "accuracy": 1.0,
@@ -255,6 +309,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_shift": {
           "cases": [
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 5,
+                  "both_wrong": 30,
+                  "label": 0,
+                  "original_only_correct": 3,
+                  "permuted_only_correct": 2,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "d9c031a47351a157ba9db5176fff56a8e0508b14f7e51ed79c92e85297c81fee",
               "metrics": {
                 "accuracy": 0.5875,
@@ -276,6 +348,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91001
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 6,
+                  "both_wrong": 29,
+                  "label": 0,
+                  "original_only_correct": 2,
+                  "permuted_only_correct": 3,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "fde60b782ccb95943a1e74b47f264839db4795f9c8acc4727b465e8a4bd6447c",
               "metrics": {
                 "accuracy": 0.6125,
@@ -297,6 +387,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91002
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 5,
+                  "both_wrong": 29,
+                  "label": 0,
+                  "original_only_correct": 3,
+                  "permuted_only_correct": 3,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "baffd46fe4e6ec7db05d7a473092df8c7889e9d24d91548180c766ed28752541",
               "metrics": {
                 "accuracy": 0.6,
@@ -655,6 +763,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "in_distribution": {
           "cases": [
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "d9c031a47351a157ba9db5176fff56a8e0508b14f7e51ed79c92e85297c81fee",
               "metrics": {
                 "accuracy": 1.0,
@@ -676,6 +802,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91001
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "fde60b782ccb95943a1e74b47f264839db4795f9c8acc4727b465e8a4bd6447c",
               "metrics": {
                 "accuracy": 1.0,
@@ -697,6 +841,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91002
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "baffd46fe4e6ec7db05d7a473092df8c7889e9d24d91548180c766ed28752541",
               "metrics": {
                 "accuracy": 1.0,
@@ -723,6 +885,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_shift": {
           "cases": [
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 3,
+                  "both_wrong": 37,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "d9c031a47351a157ba9db5176fff56a8e0508b14f7e51ed79c92e85297c81fee",
               "metrics": {
                 "accuracy": 0.5375,
@@ -744,6 +924,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91001
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 2,
+                  "both_wrong": 37,
+                  "label": 0,
+                  "original_only_correct": 1,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "fde60b782ccb95943a1e74b47f264839db4795f9c8acc4727b465e8a4bd6447c",
               "metrics": {
                 "accuracy": 0.525,
@@ -765,6 +963,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91002
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 2,
+                  "both_wrong": 37,
+                  "label": 0,
+                  "original_only_correct": 1,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "baffd46fe4e6ec7db05d7a473092df8c7889e9d24d91548180c766ed28752541",
               "metrics": {
                 "accuracy": 0.525,
@@ -866,7 +1082,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "cohort": "in_distribution",
         "max_abs_cv_difference": 0.0,
         "mean_original_normalized_rmssd": 0.1281472003875333,
-        "mean_sorted_normalized_rmssd": 0.015769811350558816,
+        "mean_sorted_normalized_rmssd": 0.015769811350558813,
         "method": "Pair each subject of the named holdout cohort with its sorted RR values: same labels, length and marginal values, deliberately altered order. Fixed already-fitted training model; no refit/selection/tuning. This nonphysiological temporal-order mismatch is separate from independent-noise holdouts and is not an extra independent cohort.",
         "original": {
           "accuracy": 1.0,
@@ -1123,6 +1339,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "in_distribution": {
           "cases": [
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "d9c031a47351a157ba9db5176fff56a8e0508b14f7e51ed79c92e85297c81fee",
               "metrics": {
                 "accuracy": 1.0,
@@ -1144,6 +1378,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91001
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "fde60b782ccb95943a1e74b47f264839db4795f9c8acc4727b465e8a4bd6447c",
               "metrics": {
                 "accuracy": 1.0,
@@ -1165,6 +1417,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91002
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "baffd46fe4e6ec7db05d7a473092df8c7889e9d24d91548180c766ed28752541",
               "metrics": {
                 "accuracy": 1.0,
@@ -1191,6 +1461,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "noise_shift": {
           "cases": [
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 3,
+                  "both_wrong": 32,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 5,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "d9c031a47351a157ba9db5176fff56a8e0508b14f7e51ed79c92e85297c81fee",
               "metrics": {
                 "accuracy": 0.6,
@@ -1212,6 +1500,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91001
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 3,
+                  "both_wrong": 35,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 2,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "fde60b782ccb95943a1e74b47f264839db4795f9c8acc4727b465e8a4bd6447c",
               "metrics": {
                 "accuracy": 0.5625,
@@ -1233,6 +1539,24 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               "seed": 91002
             },
             {
+              "correctness_pairing": [
+                {
+                  "both_correct": 3,
+                  "both_wrong": 35,
+                  "label": 0,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 2,
+                  "subjects": 40
+                },
+                {
+                  "both_correct": 40,
+                  "both_wrong": 0,
+                  "label": 1,
+                  "original_only_correct": 0,
+                  "permuted_only_correct": 0,
+                  "subjects": 40
+                }
+              ],
               "index_order_sha256": "baffd46fe4e6ec7db05d7a473092df8c7889e9d24d91548180c766ed28752541",
               "metrics": {
                 "accuracy": 0.5625,
@@ -1416,4 +1740,4 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
 }
 ```
 
-Result SHA-256: `d6f1613f502dbaf25876417c836801a01cab7f891a1755d48c6c22bbde254b52`
+Result SHA-256: `cd86181d7b5218e0449ef8c01c396c08eb68e583e089286e7dc49a3b13244f45`

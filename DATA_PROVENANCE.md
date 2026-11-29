@@ -8,3 +8,6 @@ Code and generated synthetic artifacts are released under the repository MIT lic
 
 
 November 28 diagnostic extension: Three fixed independent index-permutation seeds (91001–91003), order hashes and paired balanced-accuracy differences, separately per holdout cohort. Same RR marginals/labels and fixed training model; no favorable permutation selection or additional independent cohort. Existing primary generator, seeds and detector/model settings are unchanged.
+
+
+November 29 extension: Expose four joint correctness cells by generator class for each predeclared permutation. Discordances recover the paired balanced-accuracy delta; no extra bootstrap/population claim. Primary generator, model/detector settings and seeds unchanged.

@@ -154,6 +154,20 @@ def reversal_order_probe(model,rr_subjects):
     a=[predict(model,x) for x in original];b=[predict(model,x) for x in reversed_features]
     return dict(original=scores(truth,a),reversed=scores(truth,b),prediction_disagreements=sum(x!=y for x,y in zip(a,b)),max_abs_feature_difference=max(abs(x-y) for a,b in zip(original,reversed_features) for x,y in zip(a,b)),method='Predeclared negative control: reverse each same-subject RR sequence; CV and squared adjacent differences are mathematically invariant to reversal (floating-point summation may differ). Fixed training model, no refit or tuning. Sorting is a distinct nonphysiological perturbation; neither is clinical validation.')
 
+def paired_correctness_counts(truth,original,perturbed):
+    # Reuse the strict equal-length/binary/two-class metric contract.
+    scores(truth,original);scores(truth,perturbed)
+    rows=[]
+    for label in (0,1):
+        pairs=[(a==y,b==y) for y,a,b in zip(truth,original,perturbed) if y==label]
+        rows.append(dict(label=label,subjects=len(pairs),
+                         original_only_correct=sum(a and not b for a,b in pairs),
+                         permuted_only_correct=sum(b and not a for a,b in pairs),
+                         both_correct=sum(a and b for a,b in pairs),
+                         both_wrong=sum(not a and not b for a,b in pairs)))
+    return rows
+
+
 def permutation_order_probe(model, rr_subjects, seeds=(91001,91002,91003)):
     if not isinstance(seeds,(list,tuple)) or not seeds or any(type(v) is not int for v in seeds) or len(set(seeds))!=len(seeds):
         raise ValueError('unique integer permutation seeds required')
@@ -167,7 +181,7 @@ def permutation_order_probe(model, rr_subjects, seeds=(91001,91002,91003)):
             indices=list(range(len(rr)));rng.shuffle(indices);order.append(indices)
             permuted.append(features([rr[i] for i in indices]))
         output=[predict(model,x) for x in permuted]
-        cases.append(dict(seed=seed,index_order_sha256=digest(encode(order)),
+        cases.append(dict(correctness_pairing=paired_correctness_counts(truth,predictions,output),seed=seed,index_order_sha256=digest(encode(order)),
                           metrics=scores(truth,output),
                           original_minus_permuted_balanced_accuracy=scores(truth,predictions)['balanced_accuracy']-scores(truth,output)['balanced_accuracy'],
                           prediction_disagreements=sum(a!=b for a,b in zip(predictions,output))))
