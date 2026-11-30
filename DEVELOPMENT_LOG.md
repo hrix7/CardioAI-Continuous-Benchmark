@@ -94,3 +94,10 @@ Pre-push evidence: 39 full-suite tests passed; pipeline generation and independe
 Expose four joint correctness cells by generator class for each predeclared permutation. Discordances recover the paired balanced-accuracy delta; no extra bootstrap/population claim. Independent boundary/oracle tests added. Actual full-suite/artifact validation recorded below before publication.
 
 Pre-push evidence: 41 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated data bytes unchanged; platform floating-point differences in diagnostics remain distinct from source changes.
+
+
+## 2026-11-30 — Safe inference distance range
+
+Use hypot for centroid distances instead of overflowing squared distances. Reject nonrepresentable standardized features/distances before choosing a class; no arbitrary all-infinite winner. Training and decision ties remain unchanged. Independent analytic/boundary tests added. Full-suite and artifact validation recorded before publication.
+
+Pre-push validation: 43 full tests passed; pipeline generation and independent --verify passed; git diff --check passed. Primary generated data bytes unchanged.

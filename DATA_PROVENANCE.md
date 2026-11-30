@@ -11,3 +11,6 @@ November 28 diagnostic extension: Three fixed independent index-permutation seed
 
 
 November 29 extension: Expose four joint correctness cells by generator class for each predeclared permutation. Discordances recover the paired balanced-accuracy delta; no extra bootstrap/population claim. Primary generator, model/detector settings and seeds unchanged.
+
+
+November 30 numerical correction: Use hypot for centroid distances instead of overflowing squared distances. Reject nonrepresentable standardized features/distances before choosing a class; no arbitrary all-infinite winner. Training and decision ties remain unchanged. Generator inputs, primary data and predeclared seeds remain unchanged.

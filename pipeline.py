@@ -66,7 +66,12 @@ def predict(model, x):
     if not finite_pair(x) or not finite_pair(center) or not finite_pair(scale) or any(v<=0 for v in scale) or len(centroids)!=2 or any(not finite_pair(c) for c in centroids):
         raise ValueError('finite model and feature pairs with positive scales required')
     z = [(x[j]-center[j])/scale[j] for j in range(2)]
-    return min(range(2), key=lambda k: sum((a-b)**2 for a,b in zip(z, centroids[k])))
+    if any(not math.isfinite(v) for v in z):
+        raise ValueError('standardized features must be representable')
+    distances=[math.hypot(*(a-b for a,b in zip(z,c))) for c in centroids]
+    if any(not math.isfinite(v) for v in distances):
+        raise ValueError('centroid distances must be representable')
+    return min(range(2), key=lambda k: distances[k])
 
 def scores(truth, predicted):
     # Never let zip silently discard missing predictions or unsupported labels.

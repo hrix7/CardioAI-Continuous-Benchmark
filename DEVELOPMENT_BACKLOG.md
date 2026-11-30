@@ -88,3 +88,13 @@ Permutation correctness pairing. Expose four joint correctness cells by generato
 
 1. Review conditional strata and failure patterns before changing methods; avoid selecting favorable scenarios.
 2. Review exact public-data release/terms/checksums/participant mapping before integration.
+
+
+## Completed — 2026-11-30
+
+Safe inference distance range. Use hypot for centroid distances instead of overflowing squared distances. Reject nonrepresentable standardized features/distances before choosing a class; no arbitrary all-infinite winner. Training and decision ties remain unchanged.
+
+## Current ordered next work
+
+1. Review numerical-domain and residual/model-mismatch limits before expanding scenarios.
+2. Review exact public release/terms/checksums and participant mapping before real-data ingestion.
