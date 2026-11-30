@@ -1082,7 +1082,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "cohort": "in_distribution",
         "max_abs_cv_difference": 0.0,
         "mean_original_normalized_rmssd": 0.1281472003875333,
-        "mean_sorted_normalized_rmssd": 0.015769811350558813,
+        "mean_sorted_normalized_rmssd": 0.015769811350558816,
         "method": "Pair each subject of the named holdout cohort with its sorted RR values: same labels, length and marginal values, deliberately altered order. Fixed already-fitted training model; no refit/selection/tuning. This nonphysiological temporal-order mismatch is separate from independent-noise holdouts and is not an extra independent cohort.",
         "original": {
           "accuracy": 1.0,
@@ -1740,4 +1740,4 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
 }
 ```
 
-Result SHA-256: `e21e89dc17f8d106b21bc97fc5668102e3d703669e6183d2d2522b2a6df2cbd9`
+Result SHA-256: `409b8b8e63ed21d86c59b24d970415a6571e975c8f21466d384154fa91bbdf6f`
