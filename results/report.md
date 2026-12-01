@@ -501,6 +501,43 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
           }
         }
       },
+      "rmssd_baseline": {
+        "class_means_training_only": [
+          0.04061751932058517,
+          0.22920791388518702
+        ],
+        "in_distribution": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix_rows_true": [
+            [
+              40,
+              0
+            ],
+            [
+              0,
+              40
+            ]
+          ],
+          "n_test_subjects": 80
+        },
+        "method": "Nearest training-class mean of normalized RMSSD alone; no holdout fitting/tuning. Exact ties choose class 0; generator labels are not diagnoses.",
+        "noise_shift": {
+          "accuracy": 0.6,
+          "balanced_accuracy": 0.6,
+          "confusion_matrix_rows_true": [
+            [
+              8,
+              32
+            ],
+            [
+              0,
+              40
+            ]
+          ],
+          "n_test_subjects": 80
+        }
+      },
       "seed": 1729,
       "sorted_order_probe": {
         "cohort": "in_distribution",
@@ -1077,12 +1114,49 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
           }
         }
       },
+      "rmssd_baseline": {
+        "class_means_training_only": [
+          0.03952797158438141,
+          0.20896232924199978
+        ],
+        "in_distribution": {
+          "accuracy": 0.9875,
+          "balanced_accuracy": 0.9875,
+          "confusion_matrix_rows_true": [
+            [
+              40,
+              0
+            ],
+            [
+              1,
+              39
+            ]
+          ],
+          "n_test_subjects": 80
+        },
+        "method": "Nearest training-class mean of normalized RMSSD alone; no holdout fitting/tuning. Exact ties choose class 0; generator labels are not diagnoses.",
+        "noise_shift": {
+          "accuracy": 0.5375,
+          "balanced_accuracy": 0.5375,
+          "confusion_matrix_rows_true": [
+            [
+              3,
+              37
+            ],
+            [
+              0,
+              40
+            ]
+          ],
+          "n_test_subjects": 80
+        }
+      },
       "seed": 2718,
       "sorted_order_probe": {
         "cohort": "in_distribution",
         "max_abs_cv_difference": 0.0,
         "mean_original_normalized_rmssd": 0.1281472003875333,
-        "mean_sorted_normalized_rmssd": 0.015769811350558816,
+        "mean_sorted_normalized_rmssd": 0.015769811350558813,
         "method": "Pair each subject of the named holdout cohort with its sorted RR values: same labels, length and marginal values, deliberately altered order. Fixed already-fitted training model; no refit/selection/tuning. This nonphysiological temporal-order mismatch is separate from independent-noise holdouts and is not an extra independent cohort.",
         "original": {
           "accuracy": 1.0,
@@ -1653,6 +1727,43 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
           }
         }
       },
+      "rmssd_baseline": {
+        "class_means_training_only": [
+          0.04058935897878875,
+          0.22913695421107932
+        ],
+        "in_distribution": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "confusion_matrix_rows_true": [
+            [
+              40,
+              0
+            ],
+            [
+              0,
+              40
+            ]
+          ],
+          "n_test_subjects": 80
+        },
+        "method": "Nearest training-class mean of normalized RMSSD alone; no holdout fitting/tuning. Exact ties choose class 0; generator labels are not diagnoses.",
+        "noise_shift": {
+          "accuracy": 0.55,
+          "balanced_accuracy": 0.55,
+          "confusion_matrix_rows_true": [
+            [
+              4,
+              36
+            ],
+            [
+              0,
+              40
+            ]
+          ],
+          "n_test_subjects": 80
+        }
+      },
       "seed": 3141,
       "sorted_order_probe": {
         "cohort": "in_distribution",
@@ -1740,4 +1851,4 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
 }
 ```
 
-Result SHA-256: `409b8b8e63ed21d86c59b24d970415a6571e975c8f21466d384154fa91bbdf6f`
+Result SHA-256: `958aa0765471081678713ec02fe7c8116a07e31df1ea42cd06d853c9585acf9d`

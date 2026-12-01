@@ -101,3 +101,10 @@ Pre-push evidence: 41 full-suite tests passed, pipeline generation and independe
 Use hypot for centroid distances instead of overflowing squared distances. Reject nonrepresentable standardized features/distances before choosing a class; no arbitrary all-infinite winner. Training and decision ties remain unchanged. Independent analytic/boundary tests added. Full-suite and artifact validation recorded before publication.
 
 Pre-push validation: 43 full tests passed; pipeline generation and independent --verify passed; git diff --check passed. Primary generated data bytes unchanged.
+
+
+## 2026-12-01 — Training-only RMSSD baseline
+
+Add nearest training-class normalized-RMSSD mean as a distinct single-feature baseline, separately evaluated on both existing holdout cohorts. Exact ties choose class 0; no holdout fitting, tuning or favorable baseline selection. Independent analytic/oracle and boundary tests added. Full-suite/artifact evidence recorded before publication.
+
+Pre-push evidence: 45 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated input bytes unchanged.

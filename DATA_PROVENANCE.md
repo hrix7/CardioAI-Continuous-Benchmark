@@ -14,3 +14,6 @@ November 29 extension: Expose four joint correctness cells by generator class fo
 
 
 November 30 numerical correction: Use hypot for centroid distances instead of overflowing squared distances. Reject nonrepresentable standardized features/distances before choosing a class; no arbitrary all-infinite winner. Training and decision ties remain unchanged. Generator inputs, primary data and predeclared seeds remain unchanged.
+
+
+December 1 method extension: Add nearest training-class normalized-RMSSD mean as a distinct single-feature baseline, separately evaluated on both existing holdout cohorts. Exact ties choose class 0; no holdout fitting, tuning or favorable baseline selection. Primary generated inputs and source seeds unchanged.

@@ -98,3 +98,13 @@ Safe inference distance range. Use hypot for centroid distances instead of overf
 
 1. Review numerical-domain and residual/model-mismatch limits before expanding scenarios.
 2. Review exact public release/terms/checksums and participant mapping before real-data ingestion.
+
+
+## Completed — 2026-12-01
+
+Training-only RMSSD baseline. Add nearest training-class normalized-RMSSD mean as a distinct single-feature baseline, separately evaluated on both existing holdout cohorts. Exact ties choose class 0; no holdout fitting, tuning or favorable baseline selection.
+
+## Next ordered work
+
+1. Review these fixed comparisons and model assumptions before expanding methods.
+2. Review exact public release/terms/checksums and participant mapping before real-data integration.

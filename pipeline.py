@@ -107,6 +107,17 @@ def predict_cv_baseline(class_means,x):
         raise ValueError('finite baseline means and two-feature vector required')
     return min((0,1),key=lambda k:abs(x[0]-class_means[k]))
 
+def fit_rmssd_baseline(samples):
+    validate_training(samples)
+    return [mean([x[1] for x,y in samples if y==k]) for k in (0,1)]
+
+def predict_rmssd_baseline(class_means,x):
+    if not finite_pair(class_means) or not finite_pair(x):raise ValueError('finite RMSSD class means and feature pair required')
+    distances=[abs(x[1]-v) for v in class_means]
+    if any(not math.isfinite(v) for v in distances):raise ValueError('representable RMSSD distances required')
+    return min((0,1),key=lambda k:distances[k])
+
+
 def training_resample_scores(train,test,shifted,seed,replicates=100):
     validate_training(train)
     if type(replicates) is not int or replicates<20:
@@ -212,12 +223,14 @@ def run(config):
                 if split=='shifted_test':shifted_rr.append((rr,label))
         model = fit(train)
         cv_model = fit_cv_baseline(train)
+        rmssd_model = fit_rmssd_baseline(train)
         experiments.append({'seed':seed, 'in_distribution':bootstrap_scores([y for x,y in test],[predict(model,x) for x,y in test],seed+100000),
                             'noise_shift':bootstrap_scores([y for x,y in shifted],[predict(model,x) for x,y in shifted],seed+200000),
                             'majority_baseline':scores([y for x,y in test],[0]*len(test)),
                             'cv_baseline_in_distribution':scores([y for x,y in test],[predict_cv_baseline(cv_model,x) for x,y in test]),
                             'cv_baseline_noise_shift':scores([y for x,y in shifted],[predict_cv_baseline(cv_model,x) for x,y in shifted]),
                             'cv_baseline_class_means_training_only':cv_model,
+                            'rmssd_baseline':dict(class_means_training_only=rmssd_model,in_distribution=scores([y for x,y in test],[predict_rmssd_baseline(rmssd_model,x) for x,y in test]),noise_shift=scores([y for x,y in shifted],[predict_rmssd_baseline(rmssd_model,x) for x,y in shifted]),method='Nearest training-class mean of normalized RMSSD alone; no holdout fitting/tuning. Exact ties choose class 0; generator labels are not diagnoses.'),
                             'cv_baseline_method':'Nearest training-class mean of coefficient of variation alone; no holdout tuning; exact ties choose class 0.',
                             'training_resample_sensitivity':training_resample_scores(train,test,shifted,seed+300000),
                             'sorted_order_probe':sorted_order_probe(model,test_rr,seed+400000),
