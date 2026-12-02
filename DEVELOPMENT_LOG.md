@@ -108,3 +108,11 @@ Pre-push validation: 43 full tests passed; pipeline generation and independent -
 Add nearest training-class normalized-RMSSD mean as a distinct single-feature baseline, separately evaluated on both existing holdout cohorts. Exact ties choose class 0; no holdout fitting, tuning or favorable baseline selection. Independent analytic/oracle and boundary tests added. Full-suite/artifact evidence recorded before publication.
 
 Pre-push evidence: 45 full-suite tests passed, pipeline generation and independent --verify passed, git diff --check passed. Primary generated input bytes unchanged.
+
+## 2026-12-02
+
+CV-only inference rejects nonrepresentable distances and ambiguous numeric inputs, matching the RMSSD baseline contract.
+
+Next: retain predeclared comparisons; verify public release provenance before data integration.
+
+Validation: 46 full-suite tests passed before publication; pipeline generation and independent --verify passed. Scoped diff and whitespace checks passed. Workflows unchanged; existing workflow policy tests passed. No real patient data, holdout tuning or clinical claims.

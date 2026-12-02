@@ -1125,7 +1125,7 @@
         "rmssd_baseline": {
           "class_means_training_only": [
             0.03952797158438141,
-            0.20896232924199976
+            0.20896232924199978
           ],
           "in_distribution": {
             "accuracy": 0.9875,
@@ -1164,7 +1164,7 @@
           "cohort": "in_distribution",
           "max_abs_cv_difference": 0.0,
           "mean_original_normalized_rmssd": 0.1281472003875333,
-          "mean_sorted_normalized_rmssd": 0.015769811350558816,
+          "mean_sorted_normalized_rmssd": 0.015769811350558813,
           "method": "Pair each subject of the named holdout cohort with its sorted RR values: same labels, length and marginal values, deliberately altered order. Fixed already-fitted training model; no refit/selection/tuning. This nonphysiological temporal-order mismatch is separate from independent-noise holdouts and is not an extra independent cohort.",
           "original": {
             "accuracy": 1.0,
@@ -1859,5 +1859,5 @@
   },
   "project": "CardioAI-Continuous-Benchmark",
   "schema_version": 1,
-  "source_sha256": "2618a4a9a74b7dc5f839d20587c1134e588e184292808e0ad69ab1ddf32e7854"
+  "source_sha256": "c59d0a135028fe45c55316998baeb8a5ccd8380b6abda2d708720efb4a365a15"
 }

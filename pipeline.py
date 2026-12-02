@@ -103,9 +103,12 @@ def fit_cv_baseline(samples):
     return [mean([x[0] for x,y in samples if y==k]) for k in (0,1)]
 
 def predict_cv_baseline(class_means,x):
-    if len(class_means)!=2 or len(x)!=2 or any(not math.isfinite(v) for v in list(class_means)+list(x)):
+    if not finite_pair(class_means) or not finite_pair(x):
         raise ValueError('finite baseline means and two-feature vector required')
-    return min((0,1),key=lambda k:abs(x[0]-class_means[k]))
+    distances=[abs(x[0]-v) for v in class_means]
+    if any(not math.isfinite(v) for v in distances):
+        raise ValueError('representable CV distances required')
+    return min((0,1),key=lambda k:distances[k])
 
 def fit_rmssd_baseline(samples):
     validate_training(samples)

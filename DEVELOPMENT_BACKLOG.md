@@ -108,3 +108,9 @@ Training-only RMSSD baseline. Add nearest training-class normalized-RMSSD mean a
 
 1. Review these fixed comparisons and model assumptions before expanding methods.
 2. Review exact public release/terms/checksums and participant mapping before real-data integration.
+
+## 2026-12-02
+
+CV-only inference rejects nonrepresentable distances and ambiguous numeric inputs, matching the RMSSD baseline contract.
+
+Next: retain predeclared comparisons; verify public release provenance before data integration.
