@@ -114,3 +114,9 @@ Training-only RMSSD baseline. Add nearest training-class normalized-RMSSD mean a
 CV-only inference rejects nonrepresentable distances and ambiguous numeric inputs, matching the RMSSD baseline contract.
 
 Next: retain predeclared comparisons; verify public release provenance before data integration.
+
+## 2026-12-03
+
+Add per-class support, predicted counts, precision, recall and specificity from the same held-out confusion matrix. Undefined precision remains null; no threshold fitting or clinical interpretation. Primary synthetic generators/seeds unchanged.
+
+Next: review model assumptions and documented public release provenance before integration.

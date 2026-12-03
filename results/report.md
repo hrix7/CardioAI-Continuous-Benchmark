@@ -25,7 +25,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          }
+        ]
       },
       "cv_baseline_method": "Nearest training-class mean of coefficient of variation alone; no holdout tuning; exact ties choose class 0.",
       "cv_baseline_noise_shift": {
@@ -41,7 +59,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 6,
+            "recall": 0.15,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 0.5405405405405406,
+            "predicted_count": 74,
+            "recall": 1.0,
+            "specificity": 0.15,
+            "support": 40
+          }
+        ]
       },
       "in_distribution": {
         "accuracy": 1.0,
@@ -63,7 +99,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          }
+        ]
       },
       "majority_baseline": {
         "accuracy": 0.5,
@@ -78,7 +132,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             0
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 0.5,
+            "predicted_count": 80,
+            "recall": 1.0,
+            "specificity": 0.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": null,
+            "predicted_count": 0,
+            "recall": 0.0,
+            "specificity": 1.0,
+            "support": 40
+          }
+        ]
       },
       "model": [
         [
@@ -120,7 +192,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 8,
+            "recall": 0.2,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 0.5555555555555556,
+            "predicted_count": 72,
+            "recall": 1.0,
+            "specificity": 0.2,
+            "support": 40
+          }
+        ]
       },
       "noise_shift_sorted_order_probe": {
         "cohort": "noise_shift",
@@ -141,7 +231,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 8,
+              "recall": 0.2,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 0.5555555555555556,
+              "predicted_count": 72,
+              "recall": 1.0,
+              "specificity": 0.2,
+              "support": 40
+            }
+          ]
         },
         "paired_delta": {
           "lower": -0.45,
@@ -180,7 +288,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 39,
+              "recall": 0.975,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 0.975609756097561,
+              "predicted_count": 41,
+              "recall": 1.0,
+              "specificity": 0.975,
+              "support": 40
+            }
+          ]
         }
       },
       "permutation_controls": {
@@ -219,7 +345,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -258,7 +402,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -297,7 +459,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -341,7 +521,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 7,
+                    "recall": 0.175,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 0.547945205479452,
+                    "predicted_count": 73,
+                    "recall": 1.0,
+                    "specificity": 0.175,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.012499999999999956,
               "prediction_disagreements": 5,
@@ -380,7 +578,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 9,
+                    "recall": 0.225,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 0.5633802816901409,
+                    "predicted_count": 71,
+                    "recall": 1.0,
+                    "specificity": 0.225,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": -0.012500000000000067,
               "prediction_disagreements": 5,
@@ -419,7 +635,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 8,
+                    "recall": 0.2,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 0.5555555555555556,
+                    "predicted_count": 72,
+                    "recall": 1.0,
+                    "specificity": 0.2,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 6,
@@ -446,7 +680,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              }
+            ]
           },
           "prediction_disagreements": 0,
           "reversed": {
@@ -462,7 +714,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              }
+            ]
           }
         },
         "noise_shift": {
@@ -481,7 +751,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 8,
+                "recall": 0.2,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 0.5555555555555556,
+                "predicted_count": 72,
+                "recall": 1.0,
+                "specificity": 0.2,
+                "support": 40
+              }
+            ]
           },
           "prediction_disagreements": 0,
           "reversed": {
@@ -497,7 +785,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 8,
+                "recall": 0.2,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 0.5555555555555556,
+                "predicted_count": 72,
+                "recall": 1.0,
+                "specificity": 0.2,
+                "support": 40
+              }
+            ]
           }
         }
       },
@@ -519,7 +825,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         },
         "method": "Nearest training-class mean of normalized RMSSD alone; no holdout fitting/tuning. Exact ties choose class 0; generator labels are not diagnoses.",
         "noise_shift": {
@@ -535,7 +859,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 8,
+              "recall": 0.2,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 0.5555555555555556,
+              "predicted_count": 72,
+              "recall": 1.0,
+              "specificity": 0.2,
+              "support": 40
+            }
+          ]
         }
       },
       "seed": 1729,
@@ -558,7 +900,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         },
         "paired_delta": {
           "lower": 0.25,
@@ -597,7 +957,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               14
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 0.6060606060606061,
+              "predicted_count": 66,
+              "recall": 1.0,
+              "specificity": 0.35,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 14,
+              "recall": 0.35,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         }
       },
       "training_resample_sensitivity": {
@@ -638,7 +1016,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          }
+        ]
       },
       "cv_baseline_method": "Nearest training-class mean of coefficient of variation alone; no holdout tuning; exact ties choose class 0.",
       "cv_baseline_noise_shift": {
@@ -654,7 +1050,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 2,
+            "recall": 0.05,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 0.5128205128205128,
+            "predicted_count": 78,
+            "recall": 1.0,
+            "specificity": 0.05,
+            "support": 40
+          }
+        ]
       },
       "in_distribution": {
         "accuracy": 1.0,
@@ -676,7 +1090,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          }
+        ]
       },
       "majority_baseline": {
         "accuracy": 0.5,
@@ -691,7 +1123,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             0
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 0.5,
+            "predicted_count": 80,
+            "recall": 1.0,
+            "specificity": 0.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": null,
+            "predicted_count": 0,
+            "recall": 0.0,
+            "specificity": 1.0,
+            "support": 40
+          }
+        ]
       },
       "model": [
         [
@@ -733,7 +1183,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 3,
+            "recall": 0.075,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 0.5194805194805194,
+            "predicted_count": 77,
+            "recall": 1.0,
+            "specificity": 0.075,
+            "support": 40
+          }
+        ]
       },
       "noise_shift_sorted_order_probe": {
         "cohort": "noise_shift",
@@ -754,7 +1222,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 3,
+              "recall": 0.075,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 0.5194805194805194,
+              "predicted_count": 77,
+              "recall": 1.0,
+              "specificity": 0.075,
+              "support": 40
+            }
+          ]
         },
         "paired_delta": {
           "lower": -0.475,
@@ -793,7 +1279,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 38,
+              "recall": 0.95,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 0.9523809523809523,
+              "predicted_count": 42,
+              "recall": 1.0,
+              "specificity": 0.95,
+              "support": 40
+            }
+          ]
         }
       },
       "permutation_controls": {
@@ -832,7 +1336,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -871,7 +1393,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -910,7 +1450,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -954,7 +1512,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 3,
+                    "recall": 0.075,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 0.5194805194805194,
+                    "predicted_count": 77,
+                    "recall": 1.0,
+                    "specificity": 0.075,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -993,7 +1569,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 2,
+                    "recall": 0.05,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 0.5128205128205128,
+                    "predicted_count": 78,
+                    "recall": 1.0,
+                    "specificity": 0.05,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.012499999999999956,
               "prediction_disagreements": 1,
@@ -1032,7 +1626,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 2,
+                    "recall": 0.05,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 0.5128205128205128,
+                    "predicted_count": 78,
+                    "recall": 1.0,
+                    "specificity": 0.05,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.012499999999999956,
               "prediction_disagreements": 1,
@@ -1059,7 +1671,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              }
+            ]
           },
           "prediction_disagreements": 0,
           "reversed": {
@@ -1075,7 +1705,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              }
+            ]
           }
         },
         "noise_shift": {
@@ -1094,7 +1742,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 3,
+                "recall": 0.075,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 0.5194805194805194,
+                "predicted_count": 77,
+                "recall": 1.0,
+                "specificity": 0.075,
+                "support": 40
+              }
+            ]
           },
           "prediction_disagreements": 0,
           "reversed": {
@@ -1110,14 +1776,32 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 3,
+                "recall": 0.075,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 0.5194805194805194,
+                "predicted_count": 77,
+                "recall": 1.0,
+                "specificity": 0.075,
+                "support": 40
+              }
+            ]
           }
         }
       },
       "rmssd_baseline": {
         "class_means_training_only": [
           0.03952797158438141,
-          0.20896232924199976
+          0.20896232924199978
         ],
         "in_distribution": {
           "accuracy": 0.9875,
@@ -1132,7 +1816,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               39
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 0.975609756097561,
+              "predicted_count": 41,
+              "recall": 1.0,
+              "specificity": 0.975,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 39,
+              "recall": 0.975,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         },
         "method": "Nearest training-class mean of normalized RMSSD alone; no holdout fitting/tuning. Exact ties choose class 0; generator labels are not diagnoses.",
         "noise_shift": {
@@ -1148,7 +1850,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 3,
+              "recall": 0.075,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 0.5194805194805194,
+              "predicted_count": 77,
+              "recall": 1.0,
+              "specificity": 0.075,
+              "support": 40
+            }
+          ]
         }
       },
       "seed": 2718,
@@ -1156,7 +1876,7 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
         "cohort": "in_distribution",
         "max_abs_cv_difference": 0.0,
         "mean_original_normalized_rmssd": 0.1281472003875333,
-        "mean_sorted_normalized_rmssd": 0.015769811350558816,
+        "mean_sorted_normalized_rmssd": 0.015769811350558813,
         "method": "Pair each subject of the named holdout cohort with its sorted RR values: same labels, length and marginal values, deliberately altered order. Fixed already-fitted training model; no refit/selection/tuning. This nonphysiological temporal-order mismatch is separate from independent-noise holdouts and is not an extra independent cohort.",
         "original": {
           "accuracy": 1.0,
@@ -1171,7 +1891,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         },
         "paired_delta": {
           "lower": 0.2375,
@@ -1210,7 +1948,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               15
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 0.6153846153846154,
+              "predicted_count": 65,
+              "recall": 1.0,
+              "specificity": 0.375,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 15,
+              "recall": 0.375,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         }
       },
       "training_resample_sensitivity": {
@@ -1251,7 +2007,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          }
+        ]
       },
       "cv_baseline_method": "Nearest training-class mean of coefficient of variation alone; no holdout tuning; exact ties choose class 0.",
       "cv_baseline_noise_shift": {
@@ -1267,7 +2041,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 4,
+            "recall": 0.1,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 0.5263157894736842,
+            "predicted_count": 76,
+            "recall": 1.0,
+            "specificity": 0.1,
+            "support": 40
+          }
+        ]
       },
       "in_distribution": {
         "accuracy": 1.0,
@@ -1289,7 +2081,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 1.0,
+            "predicted_count": 40,
+            "recall": 1.0,
+            "specificity": 1.0,
+            "support": 40
+          }
+        ]
       },
       "majority_baseline": {
         "accuracy": 0.5,
@@ -1304,7 +2114,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             0
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 0.5,
+            "predicted_count": 80,
+            "recall": 1.0,
+            "specificity": 0.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": null,
+            "predicted_count": 0,
+            "recall": 0.0,
+            "specificity": 1.0,
+            "support": 40
+          }
+        ]
       },
       "model": [
         [
@@ -1346,7 +2174,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
             40
           ]
         ],
-        "n_test_subjects": 80
+        "n_test_subjects": 80,
+        "per_class": [
+          {
+            "label": 0,
+            "precision": 1.0,
+            "predicted_count": 3,
+            "recall": 0.075,
+            "specificity": 1.0,
+            "support": 40
+          },
+          {
+            "label": 1,
+            "precision": 0.5194805194805194,
+            "predicted_count": 77,
+            "recall": 1.0,
+            "specificity": 0.075,
+            "support": 40
+          }
+        ]
       },
       "noise_shift_sorted_order_probe": {
         "cohort": "noise_shift",
@@ -1367,7 +2213,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 3,
+              "recall": 0.075,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 0.5194805194805194,
+              "predicted_count": 77,
+              "recall": 1.0,
+              "specificity": 0.075,
+              "support": 40
+            }
+          ]
         },
         "paired_delta": {
           "lower": -0.4875,
@@ -1406,7 +2270,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               39
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 0.975609756097561,
+              "predicted_count": 41,
+              "recall": 1.0,
+              "specificity": 0.975,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 39,
+              "recall": 0.975,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         }
       },
       "permutation_controls": {
@@ -1445,7 +2327,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -1484,7 +2384,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -1523,7 +2441,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 1.0,
+                    "predicted_count": 40,
+                    "recall": 1.0,
+                    "specificity": 1.0,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": 0.0,
               "prediction_disagreements": 0,
@@ -1567,7 +2503,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 8,
+                    "recall": 0.2,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 0.5555555555555556,
+                    "predicted_count": 72,
+                    "recall": 1.0,
+                    "specificity": 0.2,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": -0.0625,
               "prediction_disagreements": 5,
@@ -1606,7 +2560,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 5,
+                    "recall": 0.125,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 0.5333333333333333,
+                    "predicted_count": 75,
+                    "recall": 1.0,
+                    "specificity": 0.125,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": -0.025000000000000022,
               "prediction_disagreements": 2,
@@ -1645,7 +2617,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                     40
                   ]
                 ],
-                "n_test_subjects": 80
+                "n_test_subjects": 80,
+                "per_class": [
+                  {
+                    "label": 0,
+                    "precision": 1.0,
+                    "predicted_count": 5,
+                    "recall": 0.125,
+                    "specificity": 1.0,
+                    "support": 40
+                  },
+                  {
+                    "label": 1,
+                    "precision": 0.5333333333333333,
+                    "predicted_count": 75,
+                    "recall": 1.0,
+                    "specificity": 0.125,
+                    "support": 40
+                  }
+                ]
               },
               "original_minus_permuted_balanced_accuracy": -0.025000000000000022,
               "prediction_disagreements": 2,
@@ -1672,7 +2662,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              }
+            ]
           },
           "prediction_disagreements": 0,
           "reversed": {
@@ -1688,7 +2696,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 1.0,
+                "predicted_count": 40,
+                "recall": 1.0,
+                "specificity": 1.0,
+                "support": 40
+              }
+            ]
           }
         },
         "noise_shift": {
@@ -1707,7 +2733,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 3,
+                "recall": 0.075,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 0.5194805194805194,
+                "predicted_count": 77,
+                "recall": 1.0,
+                "specificity": 0.075,
+                "support": 40
+              }
+            ]
           },
           "prediction_disagreements": 0,
           "reversed": {
@@ -1723,7 +2767,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
                 40
               ]
             ],
-            "n_test_subjects": 80
+            "n_test_subjects": 80,
+            "per_class": [
+              {
+                "label": 0,
+                "precision": 1.0,
+                "predicted_count": 3,
+                "recall": 0.075,
+                "specificity": 1.0,
+                "support": 40
+              },
+              {
+                "label": 1,
+                "precision": 0.5194805194805194,
+                "predicted_count": 77,
+                "recall": 1.0,
+                "specificity": 0.075,
+                "support": 40
+              }
+            ]
           }
         }
       },
@@ -1745,7 +2807,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         },
         "method": "Nearest training-class mean of normalized RMSSD alone; no holdout fitting/tuning. Exact ties choose class 0; generator labels are not diagnoses.",
         "noise_shift": {
@@ -1761,7 +2841,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 4,
+              "recall": 0.1,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 0.5263157894736842,
+              "predicted_count": 76,
+              "recall": 1.0,
+              "specificity": 0.1,
+              "support": 40
+            }
+          ]
         }
       },
       "seed": 3141,
@@ -1784,7 +2882,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               40
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 40,
+              "recall": 1.0,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         },
         "paired_delta": {
           "lower": 0.2375,
@@ -1823,7 +2939,25 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
               14
             ]
           ],
-          "n_test_subjects": 80
+          "n_test_subjects": 80,
+          "per_class": [
+            {
+              "label": 0,
+              "precision": 0.6060606060606061,
+              "predicted_count": 66,
+              "recall": 1.0,
+              "specificity": 0.35,
+              "support": 40
+            },
+            {
+              "label": 1,
+              "precision": 1.0,
+              "predicted_count": 14,
+              "recall": 0.35,
+              "specificity": 1.0,
+              "support": 40
+            }
+          ]
         }
       },
       "training_resample_sensitivity": {
@@ -1851,4 +2985,4 @@ Generated from `config.json` by `pipeline.py`. Metrics are computed, never hand-
 }
 ```
 
-Result SHA-256: `c56c252b088c3f2a1bc8cd6f7dfff52c306986f88b33a350960fa00346cd2885`
+Result SHA-256: `35e1d3580b3fe71f7aeeec87310a75b69ba292fba97d1d6835d12292cb9e701f`

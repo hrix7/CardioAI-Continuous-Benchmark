@@ -17,3 +17,9 @@ November 30 numerical correction: Use hypot for centroid distances instead of ov
 
 
 December 1 method extension: Add nearest training-class normalized-RMSSD mean as a distinct single-feature baseline, separately evaluated on both existing holdout cohorts. Exact ties choose class 0; no holdout fitting, tuning or favorable baseline selection. Primary generated inputs and source seeds unchanged.
+
+## 2026-12-03
+
+Add per-class support, predicted counts, precision, recall and specificity from the same held-out confusion matrix. Undefined precision remains null; no threshold fitting or clinical interpretation. Primary synthetic generators/seeds unchanged.
+
+Next: review model assumptions and documented public release provenance before integration.

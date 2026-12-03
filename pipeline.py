@@ -85,7 +85,10 @@ def scores(truth, predicted):
     recalls = [cm[k][k]/sum(cm[k]) for k in (0,1)]
     return {'confusion_matrix_rows_true': cm, 'balanced_accuracy': mean(recalls),
             'accuracy': sum(y == p for y,p in zip(truth,predicted))/len(truth),
-            'n_test_subjects': len(truth)}
+            'n_test_subjects': len(truth),
+            'per_class': [dict(label=k,support=sum(cm[k]),predicted_count=sum(row[k] for row in cm),
+                               precision=cm[k][k]/sum(row[k] for row in cm) if sum(row[k] for row in cm) else None,
+                               recall=recalls[k],specificity=cm[1-k][1-k]/sum(cm[1-k])) for k in (0,1)]}
 
 def bootstrap_scores(truth, predicted, seed, replicates=400):
     base=scores(truth,predicted)
