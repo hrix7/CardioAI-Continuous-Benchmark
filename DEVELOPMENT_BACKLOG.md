@@ -120,3 +120,9 @@ Next: retain predeclared comparisons; verify public release provenance before da
 Add per-class support, predicted counts, precision, recall and specificity from the same held-out confusion matrix. Undefined precision remains null; no threshold fitting or clinical interpretation. Primary synthetic generators/seeds unchanged.
 
 Next: review model assumptions and documented public release provenance before integration.
+
+## 2026-12-04
+
+Scoring rejects boolean/float class aliases instead of silently treating them as integer generator labels. Actual integer-labelled cohorts unchanged.
+
+Next: continue meaningful numerical/model checks and reviewed public-data prerequisites; no parameter/seed churn.

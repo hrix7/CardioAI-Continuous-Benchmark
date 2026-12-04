@@ -124,3 +124,11 @@ Add per-class support, predicted counts, precision, recall and specificity from 
 Next: review model assumptions and documented public release provenance before integration.
 
 Validation: 47 full-suite tests passed before publication. Generated artifacts and independent pipeline --verify matched; new analytic regression fixture passed. Scoped diff/whitespace checks and existing workflow policy tests passed. Workflows, action pins and permissions unchanged. No patient data, paid resources, tuning on holdout data or clinical validation claim.
+
+## 2026-12-04
+
+Scoring rejects boolean/float class aliases instead of silently treating them as integer generator labels. Actual integer-labelled cohorts unchanged.
+
+Next: continue meaningful numerical/model checks and reviewed public-data prerequisites; no parameter/seed churn.
+
+Validation: 48 full tests passed, including the new independent regression fixture(s). Pipeline generation and independent --verify passed before publication. Scoped source/test diff and whitespace checks passed; existing workflow policy tests passed. Workflows/pins/permissions unchanged. No seeds, scientific acceptance criteria, primary data or holdout sets changed; no clinical claim.

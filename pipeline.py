@@ -77,8 +77,8 @@ def scores(truth, predicted):
     # Never let zip silently discard missing predictions or unsupported labels.
     if not truth or len(truth) != len(predicted):
         raise ValueError('truth and predictions must be nonempty and equally sized')
-    if any(y not in (0, 1) for y in truth) or any(y not in (0, 1) for y in predicted):
-        raise ValueError('truth and predictions must contain only binary labels 0 and 1')
+    if any(type(y) is not int or y not in (0, 1) for y in truth) or any(type(y) is not int or y not in (0, 1) for y in predicted):
+        raise ValueError('truth and predictions must contain only integer binary labels 0 and 1')
     if set(truth) != {0, 1}:
         raise ValueError('balanced accuracy requires both true classes in this benchmark')
     cm = [[sum(y == a and p == b for y,p in zip(truth,predicted)) for b in (0,1)] for a in (0,1)]
